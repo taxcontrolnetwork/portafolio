@@ -4,7 +4,7 @@ Portafolio final de **Desarrollo Web I**. Reúne las actividades del semestre y 
 
 ## Integrantes
 
-- **Fabricio Alejanfro Villegas Zeballos** — portafolio individual en [`estudiante1/`](./estudiante1/), con ocho actividades.
+- **Fabricio Alejandro Villegas Zeballos** — portafolio individual en [`estudiante1/`](./estudiante1/), con ocho actividades.
 - **Fabrizio Martino** — página individual en [`estudiante2/`](./estudiante2/), lista para incorporar sus propias actividades y evidencias.
 
 ## Sitio publicado
