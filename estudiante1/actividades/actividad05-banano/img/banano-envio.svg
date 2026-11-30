@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title">
+  <title id="title">Caja preparada para el envío de fruta</title>
+  <rect width="640" height="400" fill="#fff1bc"/>
+  <path d="M0 300q170-62 320 0t320-6v106H0z" fill="#8bb27b"/>
+  <path d="m166 171 154-61 155 61v143l-155 63-154-63z" fill="#bc8148"/>
+  <path d="m166 171 154 62 155-62-155-61z" fill="#e2ad62"/>
+  <path d="M320 233v144m-154-206 154 62 155-62" fill="none" stroke="#8c5c38" stroke-width="8"/>
+  <path d="M258 117q4-39 41-45m43 52q2-36 37-45" fill="none" stroke="#387047" stroke-linecap="round" stroke-width="12"/>
+  <path d="M272 108q-39-45-57-14 17 42 57 29m99-12q-19-47-51-26 8 44 51 41" fill="#5e9d54"/>
+  <path d="M240 203q30-42 63-10-22 44-63 10m44 10q30-42 63-10-22 44-63 10m44-20q30-42 63-10-22 44-63 10" fill="#f3ce48" stroke="#a88634" stroke-width="3"/>
+  <text x="320" y="52" fill="#386e45" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3" text-anchor="middle">EMPAQUE CON CUIDADO</text>
+</svg>

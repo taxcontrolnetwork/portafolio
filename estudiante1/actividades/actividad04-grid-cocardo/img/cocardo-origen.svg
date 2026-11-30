@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title">
+  <title id="title">Cafetales de altura</title>
+  <defs><linearGradient id="sky" y2="1"><stop stop-color="#f0c98e"/><stop offset="1" stop-color="#f8e9c9"/></linearGradient></defs>
+  <rect width="640" height="400" fill="url(#sky)"/>
+  <circle cx="500" cy="93" r="44" fill="#d89c58"/>
+  <path d="M0 255 148 105l130 150 113-122 249 158v109H0z" fill="#466f54"/>
+  <path d="m0 287 168-120 130 147 138-102 204 128v80H0z" fill="#75936a"/>
+  <path d="M0 330q150-45 300 0t340 0v70H0z" fill="#314e3c"/>
+  <g fill="#c48b51"><circle cx="107" cy="289" r="13"/><circle cx="151" cy="311" r="13"/><circle cx="196" cy="285" r="13"/><circle cx="249" cy="326" r="13"/><circle cx="353" cy="285" r="13"/><circle cx="410" cy="312" r="13"/><circle cx="465" cy="276" r="13"/><circle cx="534" cy="322" r="13"/></g>
+  <text x="34" y="54" fill="#fff9ed" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">ORIGEN · MONTAÑA · COSECHA</text>
+</svg>

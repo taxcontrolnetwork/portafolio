@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title">
+  <title id="title">Café servido para compartir</title>
+  <rect width="640" height="400" fill="#dfb998"/>
+  <path d="M0 250h640v150H0z" fill="#7d5138"/>
+  <ellipse cx="320" cy="248" rx="178" ry="76" fill="#f3e7d0"/>
+  <ellipse cx="320" cy="239" rx="144" ry="51" fill="#fffaf0"/>
+  <ellipse cx="320" cy="229" rx="95" ry="31" fill="#704534"/>
+  <path d="M416 201q76-15 76 42t-77 43" fill="none" stroke="#f3e7d0" stroke-width="22"/>
+  <path d="M286 220q35-25 69 0-35 30-69 0z" fill="#ead2b1"/>
+  <g fill="#e8ceac"><circle cx="132" cy="283" r="13"/><circle cx="171" cy="301" r="13"/><circle cx="515" cy="293" r="13"/><circle cx="481" cy="315" r="13"/></g>
+  <text x="320" y="71" fill="#543629" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3" text-anchor="middle">UNA PAUSA PARA COMPARTIR</text>
+</svg>

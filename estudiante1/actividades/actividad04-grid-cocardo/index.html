@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portal editorial adaptable de Cocardo, maquetado con Bootstrap.">
+  <title>Cocardo | Portal editorial</title>
+  <link href="../../../assets/vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --bg-cocardo: #581825;       /* Borgoña / Vino */
+      --accent-gold: #D4AF37;       /* Dorado */
+      --dark-card: #2B181C;         /* Tarjeta oscura */
+      --light-text: #F8F9FA;
+    }
+
+    body {
+      background-color: #1A0D10;
+      color: var(--light-text);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    header {
+      background-color: var(--bg-cocardo);
+      border-bottom: 3px solid var(--accent-gold);
+    }
+
+    .navbar-dark .navbar-nav .nav-link {
+      color: var(--light-text);
+      font-weight: 500;
+    }
+
+    .navbar-dark .navbar-nav .nav-link:hover {
+      color: var(--accent-gold);
+    }
+
+    /* Hero Banner */
+    .hero-banner {
+      background: linear-gradient(135deg, #3d0e17 0%, var(--bg-cocardo) 100%);
+      border-bottom: 1px solid var(--accent-gold);
+      padding: 3rem 0;
+    }
+
+    /* Tarjetas de Artículo */
+    .article-card {
+      background-color: var(--dark-card);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      border-radius: 10px;
+      overflow: hidden;
+      height: 100%;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .article-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(212, 175, 55, 0.2);
+    }
+
+    .article-card img {
+      height: 200px;
+      object-fit: cover;
+      width: 100%;
+    }
+
+    .article-card .card-body {
+      padding: 1.25rem;
+    }
+
+    .article-card h2 {
+      color: var(--accent-gold);
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+
+    /* Aside Sticky */
+    aside {
+      background-color: var(--bg-cocardo);
+      border: 1px solid var(--accent-gold);
+      border-radius: 10px;
+      padding: 1.5rem;
+      position: sticky;
+      top: 2rem;
+    }
+
+    footer {
+      background-color: var(--bg-cocardo);
+      border-top: 3px solid var(--accent-gold);
+      color: var(--light-text);
+      padding: 1.5rem 0;
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container-fluid px-0">
+          <a class="navbar-brand fw-bold text-warning fs-3" href="#inicio">COCARDO</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navCocardoGrid">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navCocardoGrid">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+              <li class="nav-item"><a class="nav-link" href="#articulos">Artículos</a></li>
+              <li class="nav-item"><a class="nav-link" href="#destacados">Destacados</a></li>
+              <li class="nav-item"><a class="nav-link" href="#articulo-cafe">Café</a></li>
+              <li class="nav-item"><a class="nav-link" href="#footer">Contacto</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-banner text-center mb-4" id="inicio">
+    <div class="container">
+      <h1 class="display-5 text-warning fw-bold">Ideas para disfrutar cada origen</h1>
+      <p class="lead mb-0 text-light">Historias, productos y momentos alrededor de una buena taza.</p>
+    </div>
+  </section>
+
+  <!-- Main Content Grid -->
+  <main class="container">
+    <div class="row g-4">
+
+      <!-- Sección de Artículos en Cuadrícula (8 Columnas) -->
+      <div class="col-lg-8" id="articulos">
+        <div class="row row-cols-1 row-cols-md-2 g-4">
+
+          <div class="col">
+            <article class="article-card" id="articulo-cafe">
+              <img src="img/cocardo-origen.svg" alt="Ilustración de cafetales y montañas">
+              <div class="card-body">
+                <h2>Un café que nace en altura</h2>
+                <p class="card-text text-light-50">Conoce cómo el clima, el suelo y el cuidado de cada cosecha definen el perfil de una taza.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="article-card" id="articulo-tueste">
+              <img src="img/cocardo-tueste.svg" alt="Ilustración de granos tostados y una taza">
+              <div class="card-body">
+                <h2>El arte de un buen tueste</h2>
+                <p class="card-text text-light-50">Temperatura y tiempo revelan aromas distintos. Descubre qué hace especial a cada variedad.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12">
+            <article class="article-card" id="articulo-momento">
+              <img src="img/cocardo-momento.svg" alt="Ilustración de una mesa preparada para compartir café">
+              <div class="card-body">
+                <h2>Una pausa para compartir</h2>
+                <p class="card-text text-light-50">Un espacio para conversar, aprender y disfrutar las pequeñas historias que acompañan cada taza.</p>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Aside Lateral Sticky (4 Columnas) -->
+      <div class="col-lg-4">
+        <aside id="destacados">
+          <h2 class="h5 text-warning fw-bold mb-3">En esta edición</h2>
+          <p class="small">Un recorrido editorial por el café de especialidad, desde el origen del grano hasta la mesa.</p>
+          <hr class="border-warning">
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2"><a href="#articulo-cafe" class="text-warning text-decoration-none">› Café de origen</a></li>
+            <li class="mb-2"><a href="#articulo-tueste" class="text-warning text-decoration-none">› Tueste artesanal</a></li>
+            <li><a href="#articulo-momento" class="text-warning text-decoration-none">› La pausa del café</a></li>
+          </ul>
+        </aside>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center" id="footer">
+    <div class="container">
+      <p class="mb-0">&copy; 2026 Cocardo · Un espacio para descubrir el café.</p>
+      <a class="text-warning small" href="../../../index.html">← Volver al portafolio</a>
+    </div>
+  </footer>
+
+  <script src="../../../assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+</body>
+</html>

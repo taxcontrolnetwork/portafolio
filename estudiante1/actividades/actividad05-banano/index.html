@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Página de productos de Banano con artículos horizontales y Bootstrap.">
+  <title>Banano | Origen tropical</title>
+  <link href="../../../assets/vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --yellow-banana: #FFE135;     /* Amarillo Banano */
+      --green-leaf: #2E7D32;        /* Verde Hoja */
+      --soft-bg: #FFFDF0;           /* Fondo crema */
+      --text-dark: #333333;
+    }
+
+    body {
+      background-color: var(--soft-bg);
+      color: var(--text-dark);
+      font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+    }
+
+    header {
+      background-color: var(--yellow-banana);
+      border-bottom: 4px solid var(--green-leaf);
+    }
+
+    .navbar-light .navbar-nav .nav-link {
+      color: var(--text-dark);
+      font-weight: 600;
+    }
+
+    .navbar-light .navbar-nav .nav-link:hover {
+      color: var(--green-leaf);
+    }
+
+    /* Tarjetas Horizontales */
+    .horizontal-article {
+      background-color: #ffffff;
+      border: 2px solid #F0E6A2;
+      border-radius: 16px;
+      overflow: hidden;
+      margin-bottom: 1.5rem;
+      transition: box-shadow 0.3s ease;
+    }
+
+    .horizontal-article:hover {
+      box-shadow: 0 8px 24px rgba(46, 125, 50, 0.15);
+    }
+
+    .horizontal-article img {
+      width: 100%;
+      height: 100%;
+      min-height: 180px;
+      object-fit: cover;
+    }
+
+    .horizontal-article h2 {
+      color: var(--green-leaf);
+      font-size: 1.4rem;
+      font-weight: 700;
+    }
+
+    .badge-banano {
+      background-color: var(--yellow-banana);
+      color: var(--text-dark);
+      font-weight: 600;
+    }
+
+    /* Aside en formato Widget Card */
+    .aside-card {
+      background-color: #E8F5E9;
+      border: 2px solid var(--green-leaf);
+      border-radius: 16px;
+      padding: 1.5rem;
+    }
+
+    footer {
+      background-color: var(--green-leaf);
+      color: var(--yellow-banana);
+      padding: 1.5rem 0;
+      text-align: center;
+      font-weight: 600;
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="shadow-sm">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container-fluid px-0">
+          <a class="navbar-brand fw-bold text-success fs-3" href="#inicio">🍌 BANANO</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navBananoList">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navBananoList">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+              <li class="nav-item"><a class="nav-link" href="#producto-01">Productos</a></li>
+              <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+              <li class="nav-item"><a class="nav-link" href="#producto-03">Origen</a></li>
+              <li class="nav-item"><a class="nav-link" href="#footer">Contacto</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container my-5" id="inicio">
+    <div class="text-center mb-5">
+      <span class="badge badge-banano mb-2">Del campo a tu mesa</span>
+      <h1 class="display-5 fw-bold text-success">Frescura que viaja contigo</h1>
+      <p class="lead text-muted mb-0">Conoce nuestra selección de productos y el cuidado detrás de cada cosecha.</p>
+    </div>
+    <div class="row g-4">
+
+      <!-- Artículos Horizontales (8 Columnas) -->
+      <div class="col-lg-8">
+
+        <article class="horizontal-article" id="producto-01">
+          <div class="row g-0 align-items-center">
+            <div class="col-md-4">
+              <img src="img/banano-cosecha.svg" alt="Ilustración de una cosecha de bananas">
+            </div>
+            <div class="col-md-8">
+              <div class="p-3 p-md-4">
+                <span class="badge badge-banano mb-2">De temporada</span>
+                <h2>Banano fresco de la finca</h2>
+                <p class="mb-0 text-muted">Seleccionamos frutos en su punto ideal y los cuidamos desde la cosecha hasta el envío.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="horizontal-article" id="producto-02">
+          <div class="row g-0 align-items-center">
+            <div class="col-md-4">
+              <img src="img/banano-envio.svg" alt="Ilustración de una caja de fruta lista para envío">
+            </div>
+            <div class="col-md-8">
+              <div class="p-3 p-md-4">
+                <span class="badge badge-banano mb-2">Entrega cuidada</span>
+                <h2>Empaque que protege</h2>
+                <p class="mb-0 text-muted">Organizamos cada caja para conservar la frescura y facilitar una entrega segura.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="horizontal-article" id="producto-03">
+          <div class="row g-0 align-items-center">
+            <div class="col-md-4">
+              <img src="img/banano-origen.svg" alt="Ilustración de plantas de banano en un paisaje tropical">
+            </div>
+            <div class="col-md-8">
+              <div class="p-3 p-md-4">
+                <span class="badge badge-banano mb-2">Nuestra finca</span>
+                <h2>Cultivo responsable</h2>
+                <p class="mb-0 text-muted">Trabajamos con prácticas de cultivo que respetan la tierra y a las personas que la cuidan.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Aside Widget (4 Columnas) -->
+      <div class="col-lg-4">
+        <aside class="aside-card shadow-sm" id="servicios">
+          <h2 class="h5 fw-bold text-success mb-3">🍌 Novedades Banano</h2>
+          <p class="small">Este es el aside adaptado a un widget informativo con tarjetas internas.</p>
+          <div class="card border-0 bg-white p-3 rounded-3 shadow-sm mb-2">
+            <strong class="text-success">Atención cercana</strong>
+            <small class="text-muted">Te ayudamos a elegir el producto ideal.</small>
+          </div>
+          <div class="card border-0 bg-white p-3 rounded-3 shadow-sm">
+            <strong class="text-success">Envíos coordinados</strong>
+            <small class="text-muted">Empacamos cada pedido con cuidado.</small>
+          </div>
+        </aside>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="container">
+      <p class="mb-1">Banano · Frescura de origen &copy; 2026</p>
+      <a class="text-warning" href="../../../index.html">← Volver al portafolio</a>
+    </div>
+  </footer>
+
+  <script src="../../../assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+</body>
+</html>

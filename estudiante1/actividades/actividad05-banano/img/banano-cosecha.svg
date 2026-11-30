@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title">
+  <title id="title">Cosecha tropical de bananas</title>
+  <defs><linearGradient id="sky" y2="1"><stop stop-color="#dff1b6"/><stop offset="1" stop-color="#fff5c9"/></linearGradient></defs>
+  <rect width="640" height="400" fill="url(#sky)"/>
+  <circle cx="520" cy="82" r="44" fill="#ffd45c"/>
+  <path d="M0 282q130-72 257-16t383-12v146H0z" fill="#689b53"/>
+  <path d="M0 331q160-64 319-12t321-21v90H0z" fill="#3c7948"/>
+  <g stroke="#39764a" stroke-width="15" stroke-linecap="round"><path d="M177 295V104m87 183V77m103 202V96m95 183V119"/></g>
+  <g fill="#4a8d52"><path d="M174 143Q72 70 58 128q47 53 116 40m5-28q95-88 132-32-53 53-126 42m-6 44Q65 139 43 198q66 49 136 8m153-52q-84-83-122-24 47 56 122 37m-3 35q102-80 136-24-52 57-132 47m-25 34Q325 185 292 242q44 54 100 36m111-130q78-94 121-42-43 65-115 55m-14 40q95-67 130-8-50 55-127 36"/></g>
+  <path d="M91 288q38-7 72 22-38 20-72-22m132-24q34-5 64 25-35 15-64-25m132 22q39-8 70 22-39 17-70-22m105-6q38-8 70 24-37 18-70-24" fill="#f3cf46" stroke="#ab8d32" stroke-width="3"/>
+  <text x="34" y="52" fill="#2f6440" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">FRESCO · LOCAL · DE TEMPORADA</text>
+</svg>

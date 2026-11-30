@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Práctica de CSS con citas, identificadores, clases y una lista de lenguajes.">
+    <title>Práctica HTML - 14/09/2026</title>
+
+    <style>
+        /* Estilos generales simples */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .portfolio-return {
+            display: block;
+            max-width: 800px;
+            margin: 0 auto 14px;
+            color: #245c46;
+            font-size: 13px;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .contenedor {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+        }
+
+        /* ------------------------------------------- */
+        /* Estilos generales para Frases Célebres      */
+        /* ------------------------------------------- */
+        .tarjeta-frase {
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border-left: 5px solid #ccc;
+        }
+
+        .autor {
+            font-weight: bold;
+            display: block;
+            margin-top: 8px;
+            text-align: right;
+            font-style: italic;
+        }
+
+        /* Estilos específicos por ID para pintar cada frase */
+        #frase-1 { background-color: #ffebee; border-left-color: #e53935; }
+        #frase-2 { background-color: #e8f5e9; border-left-color: #43a047; }
+        #frase-3 { background-color: #e3f2fd; border-left-color: #1e88e5; }
+        #frase-4 { background-color: #fff8e1; border-left-color: #ffb300; }
+        #frase-5 { background-color: #f3e5f5; border-left-color: #8e24aa; }
+        #frase-6 { background-color: #e0f2f1; border-left-color: #00897b; }
+
+        /* ------------------------------------------- */
+        /* Estilos generales para Lenguajes            */
+        /* ------------------------------------------- */
+        .lista-lenguajes {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .item-lenguaje {
+            padding: 12px 15px;
+            margin-bottom: 8px;
+            border-radius: 4px;
+            font-weight: bold;
+            color: #ffffff;
+        }
+
+        /* Estilos específicos por ID para pintar cada lenguaje */
+        #lang-js { background-color: #f7df1e; color: #323330; }
+        #lang-py { background-color: #3572A5; }
+        #lang-java { background-color: #b07219; }
+        #lang-cpp { background-color: #f34b7d; }
+        #lang-csharp { background-color: #178600; }
+        #lang-php { background-color: #4F5D95; }
+        #lang-swift { background-color: #F05138; }
+        #lang-go { background-color: #00ADD8; }
+        #lang-rust { background-color: #dea584; color: #000000; }
+        #lang-typescript { background-color: #3178c6; }
+    </style>
+</head>
+<body>
+
+    <a class="portfolio-return" href="../../../index.html">← Volver al portafolio</a>
+    <div class="contenedor">
+        <h1>Práctica HTML / CSS</h1>
+        <p style="text-align: center; color: #666;">Entrega correspondiente al 14-9-2026</p>
+
+        <!--agregar 6 frases celebres, seleccionar por id y clases-->
+        <h2>6 Frases Célebres</h2>
+
+        <div id="frase-1" class="tarjeta-frase">
+            <p>"Pienso, luego existo."</p>
+            <span class="autor">- René Descartes</span>
+        </div>
+
+        <div id="frase-2" class="tarjeta-frase">
+            <p>"La imaginación es más importante que el conocimiento."</p>
+            <span class="autor">- Albert Einstein</span>
+        </div>
+
+        <div id="frase-3" class="tarjeta-frase">
+            <p>"El único modo de hacer un gran trabajo es amar lo que haces."</p>
+            <span class="autor">- Steve Jobs</span>
+        </div>
+
+        <div id="frase-4" class="tarjeta-frase">
+            <p>"La educación es el arma más poderosa que puedes usar para cambiar el mundo."</p>
+            <span class="autor">- Nelson Mandela</span>
+        </div>
+
+        <div id="frase-5" class="tarjeta-frase">
+            <p>"La mejor manera de predecir el futuro es crearlo."</p>
+            <span class="autor">- Peter Drucker</span>
+        </div>
+
+        <div id="frase-6" class="tarjeta-frase">
+            <p>"No hay medicina que cure lo que no cura la felicidad."</p>
+            <span class="autor">- Gabriel García Márquez</span>
+        </div>
+
+        <!--crear una lista de lenguajes de programacion (10), pintar cada lenguaje seleccionando por id y clases-->
+        <h2>Lista de 10 Lenguajes de Programación</h2>
+
+        <ul class="lista-lenguajes">
+            <li id="lang-js" class="item-lenguaje">1. JavaScript</li>
+            <li id="lang-py" class="item-lenguaje">2. Python</li>
+            <li id="lang-java" class="item-lenguaje">3. Java</li>
+            <li id="lang-cpp" class="item-lenguaje">4. C++</li>
+            <li id="lang-csharp" class="item-lenguaje">5. C#</li>
+            <li id="lang-php" class="item-lenguaje">6. PHP</li>
+            <li id="lang-swift" class="item-lenguaje">7. Swift</li>
+            <li id="lang-go" class="item-lenguaje">8. Go (Golang)</li>
+            <li id="lang-rust" class="item-lenguaje">9. Rust</li>
+            <li id="lang-typescript" class="item-lenguaje">10. TypeScript</li>
+        </ul>
+
+    </div>
+
+</body>
+</html>

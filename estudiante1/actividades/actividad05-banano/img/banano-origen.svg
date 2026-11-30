@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title">
+  <title id="title">Paisaje de cultivo sostenible</title>
+  <rect width="640" height="400" fill="#dff0d0"/>
+  <circle cx="515" cy="85" r="43" fill="#f3cf5b"/>
+  <path d="M0 230 133 111l116 120 137-144 254 192v121H0z" fill="#70936c"/>
+  <path d="M0 293 148 193l145 114 155-129 192 147v54H0z" fill="#a5bb76"/>
+  <path d="M0 330q119-55 240-5t240 0 160-4v79H0z" fill="#45764d"/>
+  <g stroke="#356d43" stroke-width="11"><path d="M146 327V230m150 78V188m156 142v-99m91 106V231"/></g>
+  <g fill="#579057"><path d="M144 270q-65-57-89-20 34 48 90 38m7-27q68-56 91-16-37 47-91 35m57-76q-62-53-88-13 34 49 90 37m8-24q68-56 91-16-37 47-91 35m62 44q-60-50-85-13 31 46 86 37m-7-25q65-55 88-15-35 47-89 35m4 8q-61-50-84-13 32 47 86 36m65 8q-58-52-84-15 33 47 87 36m5-24q66-56 90-16-38 48-92 35"/></g>
+  <text x="34" y="52" fill="#315e3b" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">CULTIVO QUE CUIDA LA TIERRA</text>
+</svg>

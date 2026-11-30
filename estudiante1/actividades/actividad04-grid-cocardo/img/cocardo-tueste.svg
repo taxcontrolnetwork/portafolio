@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title">
+  <title id="title">Granos de café recién tostados</title>
+  <rect width="640" height="400" fill="#351d20"/>
+  <circle cx="320" cy="205" r="151" fill="#774331"/>
+  <circle cx="320" cy="205" r="126" fill="#211617"/>
+  <g fill="#b8794a" stroke="#e0b07b" stroke-width="2">
+    <ellipse cx="249" cy="143" rx="25" ry="17" transform="rotate(32 249 143)"/><ellipse cx="319" cy="126" rx="25" ry="17" transform="rotate(-18 319 126)"/>
+    <ellipse cx="386" cy="155" rx="25" ry="17" transform="rotate(48 386 155)"/><ellipse cx="220" cy="211" rx="25" ry="17" transform="rotate(-22 220 211)"/>
+    <ellipse cx="294" cy="195" rx="25" ry="17" transform="rotate(55 294 195)"/><ellipse cx="367" cy="218" rx="25" ry="17" transform="rotate(-32 367 218)"/>
+    <ellipse cx="262" cy="278" rx="25" ry="17" transform="rotate(37 262 278)"/><ellipse cx="344" cy="282" rx="25" ry="17" transform="rotate(-12 344 282)"/>
+  </g>
+  <text x="320" y="370" fill="#f3d9b6" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3" text-anchor="middle">TOSTADO ARTESANAL</text>
+</svg>

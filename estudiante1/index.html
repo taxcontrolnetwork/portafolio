@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio individual de Fabricio Alejanfro Villegas Zeballos para Desarrollo Web I.">
+  <title>Fabricio Villegas | Portafolio individual</title>
+  <link rel="stylesheet" href="../assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="../assets/css/portfolio.css">
+</head>
+<body class="portfolio-page">
+  <header class="site-header">
+    <nav class="site-nav container" aria-label="Navegación principal">
+      <a class="wordmark" href="../index.html"><span class="wordmark-icon" aria-hidden="true">&lt;/&gt;</span> Bitácora<span>Web</span></a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="primaryNav">
+        <a href="../index.html">Portada del grupo</a>
+        <a href="#actividades">Actividades</a>
+        <a class="nav-cta" href="https://github.com/taxcontrolnetwork/trabajo-colaborativo" target="_blank" rel="noreferrer">Repositorio <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="student-hero">
+      <div class="container">
+        <a class="student-back" href="../index.html"><span aria-hidden="true">←</span> Portafolio del grupo</a>
+        <p class="eyebrow">PORTAFOLIO INDIVIDUAL · DESARROLLO WEB I</p>
+        <h1>Fabricio Alejanfro<br><span>Villegas Zeballos</span></h1>
+        <p>Un registro de las prácticas realizadas durante el semestre: desde la estructura básica de una página hasta la interacción con JavaScript y el DOM.</p>
+        <div class="student-details"><span>8 actividades</span><span>HTML y CSS</span><span>Bootstrap</span><span>JavaScript</span></div>
+      </div>
+    </section>
+
+    <section class="activities-section" id="actividades">
+      <div class="container">
+        <div class="activities-heading">
+          <div><p class="eyebrow">TRABAJOS DEL SEMESTRE</p><h2>Prácticas y proyectos</h2></div>
+          <span class="activity-count" id="activityCount">8 actividades</span>
+        </div>
+        <div class="filter-list" role="group" aria-label="Filtrar actividades">
+          <button class="filter-button" type="button" data-filter="all" aria-pressed="true">Todas</button>
+          <button class="filter-button" type="button" data-filter="html" aria-pressed="false">HTML</button>
+          <button class="filter-button" type="button" data-filter="css" aria-pressed="false">CSS</button>
+          <button class="filter-button" type="button" data-filter="bootstrap" aria-pressed="false">Bootstrap</button>
+          <button class="filter-button" type="button" data-filter="javascript" aria-pressed="false">JavaScript</button>
+        </div>
+
+        <div class="activity-grid">
+          <article class="activity-card" data-category="html">
+            <a class="activity-preview" href="actividades/actividad01-memes/index.html" aria-label="Abrir vista previa de HTML: listas y galería"><img src="actividades/actividad01-memes/img/captura.png" alt="Captura de la práctica HTML de listas y galería de memes" loading="lazy"></a>
+            <div class="activity-body">
+              <div class="activity-meta"><span>Fundamentos · HTML</span><span class="activity-number">01 / 08</span></div>
+              <h3>Listas, imágenes y enlaces</h3>
+              <p>Práctica de estructura HTML con listas ordenadas y desordenadas, una galería local y enlaces externos.</p>
+              <div class="activity-tags"><span>HTML5</span><span>Listas</span><span>Enlaces</span></div>
+              <div class="activity-links"><a href="actividades/actividad01-memes/index.html">Ver proyecto <span aria-hidden="true">↗</span></a><a href="actividades/actividad01-memes/img/captura.png">Captura</a></div>
+            </div>
+          </article>
+
+          <article class="activity-card" data-category="css">
+            <a class="activity-preview" href="actividades/actividad02-css/index.html" aria-label="Abrir vista previa de frases y lenguajes"><img src="actividades/actividad02-css/img/captura.png" alt="Captura de frases célebres y lenguajes con estilos CSS" loading="lazy"></a>
+            <div class="activity-body">
+              <div class="activity-meta"><span>Estilos · HTML + CSS</span><span class="activity-number">02 / 08</span></div>
+              <h3>Frases y lenguajes de programación</h3>
+              <p>Uso de clases, identificadores, colores y reglas CSS para presentar citas y una lista de lenguajes.</p>
+              <div class="activity-tags"><span>CSS</span><span>Clases</span><span>Selectores</span></div>
+              <div class="activity-links"><a href="actividades/actividad02-css/index.html">Ver proyecto <span aria-hidden="true">↗</span></a><a href="actividades/actividad02-css/img/captura.png">Captura</a></div>
+            </div>
+          </article>
+
+          <article class="activity-card" data-category="html">
+            <a class="activity-preview" href="actividades/actividad03-formularios/index.html" aria-label="Abrir vista previa del formulario"><img src="actividades/actividad03-formularios/img/captura.png" alt="Captura del formulario de registro responsivo" loading="lazy"></a>
+            <div class="activity-body">
+              <div class="activity-meta"><span>Formularios · HTML + CSS</span><span class="activity-number">03 / 08</span></div>
+              <h3>Formulario de registro</h3>
+              <p>Campos de texto, correo, contraseña, selección y botones con validación nativa del navegador.</p>
+              <div class="activity-tags"><span>Formularios</span><span>Validación</span><span>Accesibilidad</span></div>
+              <div class="activity-links"><a href="actividades/actividad03-formularios/index.html">Ver proyecto <span aria-hidden="true">↗</span></a><a href="actividades/actividad03-formularios/img/captura.png">Captura</a></div>
+            </div>
+          </article>
+
+          <article class="activity-card" data-category="bootstrap">
+            <a class="activity-preview" href="actividades/actividad04-grid-cocardo/index.html" aria-label="Abrir vista previa del portal Cocardo"><img src="actividades/actividad04-grid-cocardo/img/captura.png" alt="Captura de la cuadrícula de artículos del portal Cocardo" loading="lazy"></a>
+            <div class="activity-body">
+              <div class="activity-meta"><span>Maquetación · Bootstrap</span><span class="activity-number">04 / 08</span></div>
+              <h3>Portal Cocardo: diseño en cuadrícula</h3>
+              <p>Maquetación adaptable de un portal editorial con navegación, tarjetas de artículos y panel lateral.</p>
+              <div class="activity-tags"><span>Bootstrap</span><span>Grid</span><span>Responsive</span></div>
+              <div class="activity-links"><a href="actividades/actividad04-grid-cocardo/index.html">Ver proyecto <span aria-hidden="true">↗</span></a><a href="actividades/actividad04-grid-cocardo/img/captura.png">Captura</a></div>
+            </div>
+          </article>
+
+          <article class="activity-card" data-category="bootstrap">
+            <a class="activity-preview" href="actividades/actividad05-banano/index.html" aria-label="Abrir vista previa de la lista horizontal Banano"><img src="actividades/actividad05-banano/img/captura.png" alt="Captura de la página Banano con artículos horizontales" loading="lazy"></a>
+            <div class="activity-body">
+              <div class="activity-meta"><span>Maquetación · Bootstrap</span><span class="activity-number">05 / 08</span></div>
+              <h3>Banano: artículos horizontales</h3>
+              <p>Composición de contenido en filas, imágenes locales, navegación adaptable y un panel informativo.</p>
+              <div class="activity-tags"><span>Bootstrap</span><span>Componentes</span><span>Responsive</span></div>
+              <div class="activity-links"><a href="actividades/actividad05-banano/index.html">Ver proyecto <span aria-hidden="true">↗</span></a><a href="actividades/actividad05-banano/img/captura.png">Captura</a></div>
+            </div>
+          </article>
+
+          <article class="activity-card" data-category="bootstrap">
+            <a class="activity-preview" href="actividades/actividad06-cafe-bootstrap/index.html" aria-label="Abrir vista previa de Café Sabor Ancestral"><img src="actividades/actividad06-cafe-bootstrap/img/captura.png" alt="Captura de la página de cafetería construida con Bootstrap" loading="lazy"></a>
+            <div class="activity-body">
+              <div class="activity-meta"><span>Proyecto · Bootstrap</span><span class="activity-number">06 / 08</span></div>
+              <h3>Café Sabor Ancestral</h3>
+              <p>Landing page de una cafetería con carrusel, catálogo, indicadores, formulario y recursos guardados en local.</p>
+              <div class="activity-tags"><span>Bootstrap</span><span>Carrusel</span><span>Formularios</span></div>
+              <div class="activity-links"><a href="actividades/actividad06-cafe-bootstrap/index.html">Ver proyecto <span aria-hidden="true">↗</span></a><a href="actividades/actividad06-cafe-bootstrap/img/captura.png">Captura</a></div>
+            </div>
+          </article>
+
+          <article class="activity-card" data-category="bootstrap">
+            <a class="activity-preview" href="actividades/actividad07-cloudsync/index.html" aria-label="Abrir vista previa de CloudSync Pro"><img src="actividades/actividad07-cloudsync/img/captura.png" alt="Captura de la tabla de precios y planes de CloudSync Pro" loading="lazy"></a>
+            <div class="activity-body">
+              <div class="activity-meta"><span>Componentes · Bootstrap</span><span class="activity-number">07 / 08</span></div>
+              <h3>CloudSync Pro: planes y precios</h3>
+              <p>Presentación de planes de almacenamiento y tabla comparativa con diseño adaptable y enlaces funcionales.</p>
+              <div class="activity-tags"><span>Bootstrap</span><span>Tarjetas</span><span>Tablas</span></div>
+              <div class="activity-links"><a href="actividades/actividad07-cloudsync/index.html">Ver proyecto <span aria-hidden="true">↗</span></a><a href="actividades/actividad07-cloudsync/img/captura.png">Captura</a></div>
+            </div>
+          </article>
+
+          <article class="activity-card" data-category="javascript">
+            <a class="activity-preview" href="actividades/actividad08-selectores-dom/index.html" aria-label="Abrir vista previa del laboratorio de selectores DOM"><img src="actividades/actividad08-selectores-dom/img/captura.png" alt="Captura del laboratorio interactivo de selectores del DOM" loading="lazy"></a>
+            <div class="activity-body">
+              <div class="activity-meta"><span>Interacción · JavaScript</span><span class="activity-number">08 / 08</span></div>
+              <h3>Laboratorio de selectores DOM</h3>
+              <p>Demostración interactiva de selectores por ID, clase, etiqueta, atributo name y querySelectorAll.</p>
+              <div class="activity-tags"><span>JavaScript</span><span>DOM</span><span>Eventos</span></div>
+              <div class="activity-links"><a href="actividades/actividad08-selectores-dom/index.html">Ver proyecto <span aria-hidden="true">↗</span></a><a href="actividades/actividad08-selectores-dom/img/captura.png">Captura</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-layout">
+      <a class="wordmark" href="../index.html"><span class="wordmark-icon" aria-hidden="true">&lt;/&gt;</span> Bitácora<span>Web</span></a>
+      <p>Fabricio Villegas · Desarrollo Web I</p>
+      <a href="../index.html">Volver a la portada <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+  <script src="../assets/js/portfolio.js"></script>
+</body>
+</html>

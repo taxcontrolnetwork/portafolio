@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-labelledby="title">
+  <title id="title">Gato ilustrado junto a una mesa</title>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e6f0e5"/><stop offset="1" stop-color="#f8e6ca"/></linearGradient></defs>
+  <rect width="600" height="360" fill="url(#bg)"/>
+  <circle cx="500" cy="70" r="37" fill="#f3c86d" opacity=".8"/>
+  <path d="M75 268h450v28H75z" fill="#a16b4b"/><path d="M105 296h20v42h-20zm370 0h20v42h-20z" fill="#81543c"/>
+  <path d="M232 256c-18-46-9-112 18-145l24 33 32-52 28 54c38 31 43 90 19 129z" fill="#687c69"/>
+  <path d="M264 167l18 11-19 8m64-19-18 11 19 8" fill="#e7b290"/>
+  <ellipse cx="281" cy="193" rx="5" ry="7" fill="#17241f"/><ellipse cx="323" cy="193" rx="5" ry="7" fill="#17241f"/>
+  <path d="m295 210 8 6 8-6m-8 6c-5 10-17 11-24 6m24-6c5 10 17 11 24 6" fill="none" stroke="#f8eee0" stroke-linecap="round" stroke-width="4"/>
+  <path d="M254 219l-44-8m45 17-52 7m141-16 44-8m-45 17 52 7" stroke="#f5eee2" stroke-linecap="round" stroke-width="3"/>
+  <text x="300" y="58" fill="#245c46" font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">MODO: ESPERAR EL ALMUERZO</text>
+</svg>

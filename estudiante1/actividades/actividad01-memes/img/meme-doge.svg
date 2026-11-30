@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-labelledby="title">
+  <title id="title">Perro ilustrado en un parque colorido</title>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#bfe7df"/><stop offset="1" stop-color="#f8efcf"/></linearGradient></defs>
+  <rect width="600" height="360" fill="url(#sky)"/>
+  <circle cx="92" cy="82" r="44" fill="#f3c86d"/>
+  <path d="M0 260c120-57 218-20 305-46s200-52 295 6v140H0z" fill="#93b98c"/>
+  <path d="M210 265c-12-52 0-122 26-145l40 23 12-61 40 56 41-28 17 61c24 41 22 82 7 110z" fill="#bb8153"/>
+  <path d="M236 153c-59-43-79-11-46 58l41 18m137-82c59-43 79-11 46 58l-41 18" fill="#9d6847"/>
+  <ellipse cx="273" cy="186" rx="6" ry="8" fill="#252c28"/><ellipse cx="337" cy="186" rx="6" ry="8" fill="#252c28"/>
+  <ellipse cx="305" cy="213" rx="21" ry="14" fill="#f2d4b0"/><ellipse cx="305" cy="207" rx="8" ry="6" fill="#3e342b"/>
+  <path d="M292 224q13 13 26 0" fill="none" stroke="#573d33" stroke-linecap="round" stroke-width="4"/>
+  <text x="300" y="46" fill="#245c46" font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">HOLA, SOY TU NUEVO AMIGO</text>
+</svg>

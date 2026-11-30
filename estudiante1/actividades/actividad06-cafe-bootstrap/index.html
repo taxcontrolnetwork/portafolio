@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sitio demostrativo de café de especialidad con componentes y diseño adaptable de Bootstrap.">
+    <title>Café Sabor Ancestral - Especialidad Artesanal</title>
+    <link href="../../../assets/vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fdfbf7;
+            color: #332922;
+        }
+        .hero-carousel img {
+            height: 550px;
+            object-fit: cover;
+            filter: brightness(0.75);
+        }
+        .carousel-caption {
+            background: rgba(0, 0, 0, 0.4);
+            border-radius: 10px;
+            padding: 20px;
+        }
+        .card-custom {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: none;
+            border-radius: 12px;
+        }
+        .card-custom:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(92, 64, 51, 0.15);
+        }
+        .bg-coffee-dark {
+            background-color: #2c1d11;
+        }
+        .text-coffee {
+            color: #6f4e37;
+        }
+        .btn-coffee {
+            background-color: #8c6239;
+            color: white;
+        }
+        .btn-coffee:hover {
+            background-color: #6f4e37;
+            color: white;
+        }
+        .portfolio-back {
+            display: block;
+            padding: 8px max(calc((100vw - 1140px) / 2), 20px);
+            background: #e9e1d6;
+            color: #4e3828;
+            font-size: 13px;
+            font-weight: 700;
+            text-decoration: none;
+        }
+        .fa-solid, .fa-brands { font-style: normal; }
+        .fa-mug-hot::before { content: "☕"; }
+        .fa-seedling::before { content: "✿"; }
+        .fa-fire-burner::before { content: "♨"; }
+        .fa-paper-plane::before { content: "➤"; }
+        .fa-facebook-f::before { content: "f"; }
+        .fa-instagram::before { content: "◎"; }
+        .fa-tiktok::before { content: "♪"; }
+        .fa-whatsapp::before { content: "◉"; }
+        .fa-location-dot::before { content: "⌖"; }
+        .fa-phone::before { content: "☎"; }
+        .fa-envelope::before { content: "✉"; }
+        .fa-clock::before { content: "◷"; }
+        .contact-form-message { min-height: 24px; }
+        @media (max-width: 767px) {
+            .hero-carousel img { height: 390px; }
+            .portfolio-back { padding-inline: 16px; }
+        }
+    </style>
+</head>
+<body>
+
+    <a class="portfolio-back" href="../../../index.html">← Volver al portafolio</a>
+    <header class="sticky-top shadow-sm">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-coffee-dark">
+            <div class="container">
+                <a class="navbar-brand fw-bold fs-4" href="#inicio">
+                    <i class="fa-solid fa-mug-hot text-warning me-2"></i>Sabor Ancestral
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav align-items-lg-center">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#inicio">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#nosotros">Nosotros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#variedades">Variedades</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#estadisticas">Estadísticas</a>
+                        </li>
+                        <li class="nav-item ms-lg-2">
+                            <a class="btn btn-coffee btn-sm px-3 py-2 rounded-pill" href="#contacto">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero-carousel">
+            <div id="coffeeCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#coffeeCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#coffeeCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#coffeeCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    <button type="button" data-bs-target="#coffeeCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                    <button type="button" data-bs-target="#coffeeCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="img/cafe-taza.jpg" class="d-block w-100" alt="Café recién preparado">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h2 class="fw-bold">Café de Especialidad 100% Artesanal</h2>
+                            <p>Cultivado en altura y tostado con precisión para despertar tus sentidos.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/granos-cafe.jpg" class="d-block w-100" alt="Granos de café tostados">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h2 class="fw-bold">Selección de Granos Premium</h2>
+                            <p>Variedades únicas seleccionadas grano a grano por expertos baristas.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/latte-art.jpg" class="d-block w-100" alt="Arte en Latte">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h2 class="fw-bold">Arte Latte Excepcional</h2>
+                            <p>Cada taza es una obra de arte creada con pasión y técnica depurada.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/cosecha-cafe.jpg" class="d-block w-100" alt="Cosecha manual de café">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h2 class="fw-bold">Cosecha Sostenible</h2>
+                            <p>Trabajamos mano a mano con productores locales bajo prácticas ecológicas.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/cafeteria.jpg" class="d-block w-100" alt="Ambiente de cafetería acogedor">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h2 class="fw-bold">Tu Espacio Favorito</h2>
+                            <p>Un ambiente cálido y acogedor diseñado para disfrutar cada sorbo.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#coffeeCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#coffeeCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+        </section>
+
+        <section id="nosotros" class="py-5 bg-white">
+            <div class="container py-4">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <img src="img/cafe-interior.jpg" alt="Nuestra cafetería" class="img-fluid rounded-4 shadow">
+                    </div>
+                    <div class="col-lg-6">
+                        <span class="badge bg-warning text-dark mb-2 px-3 py-1 fw-semibold rounded-pill">Nuestra Historia</span>
+                        <h2 class="fw-bold text-coffee mb-4">Pasión y tradición en cada grano de café</h2>
+                        <p class="text-muted mb-3">En <strong>Sabor Ancestral</strong> nos dedicamos a rescatar los mejores perfiles de taza de caficultores locales. Cada temporada viajamos por las regiones montañosas para seleccionar cosechas que destacan por sus notas florales, frutales y de chocolate amargo.</p>
+                        <p class="text-muted mb-4">Creemos que el café no es solo una bebida energizante, sino un ritual de conexión humana, cultura y sostenibilidad.</p>
+                        <div class="row g-3">
+                            <div class="col-sm-6">
+                                <div class="d-flex align-items-center">
+                                    <i class="fa-solid fa-seedling text-success fs-3 me-3"></i>
+                                    <div>
+                                        <h6 class="mb-0 fw-bold">100% Orgánico</h6>
+                                        <small class="text-muted">Libre de pesticidas artificiales</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="d-flex align-items-center">
+                                    <i class="fa-solid fa-fire-burner text-danger fs-3 me-3"></i>
+                                    <div>
+                                        <h6 class="mb-0 fw-bold">Tueste Artesanal</h6>
+                                        <small class="text-muted">Controlado en pequeños lotes</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="variedades" class="py-5 bg-light">
+            <div class="container py-4">
+                <div class="text-center mb-5">
+                    <span class="badge bg-coffee text-white mb-2 px-3 py-1 rounded-pill bg-secondary">Catálogo</span>
+                    <h2 class="fw-bold text-coffee">Nuestras Variedades Destacadas</h2>
+                    <p class="text-muted">Descubre los perfiles de sabor exclusivos que ofrecemos esta temporada</p>
+                </div>
+                <div class="row g-4">
+                    <article class="col-md-4">
+                        <div class="card card-custom h-100 bg-white shadow-sm">
+                            <img src="img/cafe-geisha.jpg" class="card-img-top rounded-top-4" alt="Café Geisha">
+                            <div class="card-body p-4">
+                                <span class="badge bg-warning text-dark mb-2">Edición Limitada</span>
+                                <h4 class="card-title fw-bold">Geisha de Altura</h4>
+                                <p class="card-text text-muted">Notas florales a jazmín, con sutiles matices cítricos de bergamota y cuerpo sedoso.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="text-coffee fw-bold fs-5">$18.50 / 250g</span>
+                                    <button class="btn btn-outline-dark btn-sm rounded-pill">Ver Detalles</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="col-md-4">
+                        <div class="card card-custom h-100 bg-white shadow-sm">
+                            <img src="img/cafe-taza.jpg" class="card-img-top rounded-top-4" alt="Café Bourbon Rojo">
+                            <div class="card-body p-4">
+                                <span class="badge bg-success mb-2">Más Vendido</span>
+                                <h4 class="card-title fw-bold">Bourbon Rojo</h4>
+                                <p class="card-text text-muted">Aromas intensos a chocolate negro, caramelo tostado y un dulzor natural prolongado.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="text-coffee fw-bold fs-5">$14.00 / 250g</span>
+                                    <button class="btn btn-outline-dark btn-sm rounded-pill">Ver Detalles</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="col-md-4">
+                        <div class="card card-custom h-100 bg-white shadow-sm">
+                            <img src="img/cosecha-cafe.jpg" class="card-img-top rounded-top-4" alt="Café Catuaí Amarillo">
+                            <div class="card-body p-4">
+                                <span class="badge bg-info text-dark mb-2">Clásico</span>
+                                <h4 class="card-title fw-bold">Catuaí Amarillo</h4>
+                                <p class="card-text text-muted">Equilibrio perfecto con notas de frutos secos, panela y acidez málica brillante.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="text-coffee fw-bold fs-5">$15.20 / 250g</span>
+                                    <button class="btn btn-outline-dark btn-sm rounded-pill">Ver Detalles</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="estadisticas" class="py-5 bg-white">
+            <div class="container py-4">
+                <div class="text-center mb-5">
+                    <span class="badge bg-warning text-dark mb-2 px-3 py-1 rounded-pill">Datos del Sector</span>
+                    <h2 class="fw-bold text-coffee">Estadísticas de Producción y Consumo</h2>
+                    <p class="text-muted">Indicadores clave de nuestra cadena de valor y mercado de especialidad</p>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="table-responsive shadow-sm rounded-4 border">
+                            <table class="table table-hover align-middle mb-0">
+                                <thead class="table-dark bg-coffee-dark text-white">
+                                    <tr>
+                                        <th scope="col" class="py-3 ps-4">Variedad / Indicador</th>
+                                        <th scope="col" class="py-3">Región de Cultivo</th>
+                                        <th scope="col" class="py-3">Producción Anual (QQ)</th>
+                                        <th scope="col" class="py-3">Consumo Global</th>
+                                        <th scope="col" class="py-3 pe-4">Crecimiento Est.</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <th scope="row" class="ps-4 fw-semibold text-coffee">
+                                            <i class="fa-solid fa-seedling me-2 text-success"></i> Geisha
+                                        </th>
+                                        <td>Altas Cumbres (1,800m)</td>
+                                        <td>1,250 Quintales</td>
+                                        <td>
+                                            <div class="progress" style="height: 8px;">
+                                                <div class="progress-bar bg-warning" role="progressbar" style="width: 65%;" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
+                                            </div>
+                                            <small class="text-muted">65% Exportación</small>
+                                        </td>
+                                        <td class="pe-4 text-success fw-bold">+12.4%</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="ps-4 fw-semibold text-coffee">
+                                            <i class="fa-solid fa-seedling me-2 text-danger"></i> Bourbon Rojo
+                                        </th>
+                                        <td>Valle Central (1,400m)</td>
+                                        <td>4,800 Quintales</td>
+                                        <td>
+                                            <div class="progress" style="height: 8px;">
+                                                <div class="progress-bar bg-success" role="progressbar" style="width: 85%;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                                            </div>
+                                            <small class="text-muted">85% Consumo local/regional</small>
+                                        </td>
+                                        <td class="pe-4 text-success fw-bold">+8.1%</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="ps-4 fw-semibold text-coffee">
+                                            <i class="fa-solid fa-seedling me-2 text-info"></i> Catuaí Amarillo
+                                        </th>
+                                        <td>Laderas del Norte (1,200m)</td>
+                                        <td>3,100 Quintales</td>
+                                        <td>
+                                            <div class="progress" style="height: 8px;">
+                                                <div class="progress-bar bg-info" role="progressbar" style="width: 70%;" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
+                                            </div>
+                                            <small class="text-muted">70% Mixto</small>
+                                        </td>
+                                        <td class="pe-4 text-success fw-bold">+5.3%</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="ps-4 fw-semibold text-coffee">
+                                            <i class="fa-solid fa-seedling me-2 text-secondary"></i> Robusta Especial
+                                        </th>
+                                        <td>Zonas Tropicales (800m)</td>
+                                        <td>2,400 Quintales</td>
+                                        <td>
+                                            <div class="progress" style="height: 8px;">
+                                                <div class="progress-bar bg-secondary" role="progressbar" style="width: 50%;" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
+                                            </div>
+                                            <small class="text-muted">50% Industria blend</small>
+                                        </td>
+                                        <td class="pe-4 text-danger fw-bold">-1.2%</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="py-5 bg-light">
+            <div class="container py-4">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="card shadow-sm border-0 rounded-4 p-4 p-md-5 bg-white">
+                            <div class="text-center mb-4">
+                                <span class="badge bg-coffee text-white mb-2 px-3 py-1 rounded-pill bg-secondary">Escríbenos</span>
+                                <h2 class="fw-bold text-coffee">Formulario de Contacto</h2>
+                                <p class="text-muted">¿Tienes dudas sobre nuestros granos o deseas cotizar para tu cafetería? Contáctanos.</p>
+                            </div>
+                            <form id="cafeContactForm">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="nombre" class="form-label fw-semibold">Nombre Completo</label>
+                                        <input type="text" class="form-control rounded-3" id="nombre" placeholder="Ej. Juan Pérez" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="email" class="form-label fw-semibold">Correo Electrónico</label>
+                                        <input type="email" class="form-control rounded-3" id="email" placeholder="correo@ejemplo.com" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="asunto" class="form-label fw-semibold">Asunto de Interés</label>
+                                        <select class="form-select rounded-3" id="asunto" required>
+                                            <option value="" selected disabled>Seleccione una opción...</option>
+                                            <option value="compra">Compra de Café en Grano</option>
+                                            <option value="mayorista">Cotización para Cafeterías / Mayorista</option>
+                                            <option value="taller">Talleres de Barista y Cata</option>
+                                            <option value="otro">Otro Motivo</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="mensaje" class="form-label fw-semibold">Mensaje</label>
+                                        <textarea class="form-control rounded-3" id="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                                    </div>
+                                    <div class="col-12 text-center mt-4">
+                                        <button type="submit" class="btn btn-coffee btn-lg px-5 rounded-pill shadow-sm">
+                                            <i class="fa-solid fa-paper-plane me-2"></i>Enviar Mensaje
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                            <p class="contact-form-message text-center text-success mt-3 mb-0" id="cafeFormMessage" role="status" aria-live="polite"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-coffee-dark text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4 justify-content-between">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-3">
+                        <i class="fa-solid fa-mug-hot text-warning me-2"></i>Sabor Ancestral
+                    </h5>
+                    <p class="text-white-50 small">Café de especialidad artesanal cultivado con respeto por la tierra y pasión por el buen gusto. Llevando el aroma de la montaña directo a tu taza.</p>
+                    <div class="d-flex gap-3 fs-5 mt-3">
+                        <a href="#contacto" class="text-white-50 hover-text-white" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#contacto" class="text-white-50 hover-text-white" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#contacto" class="text-white-50 hover-text-white" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="#contacto" class="text-white-50 hover-text-white" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-6">
+                    <h6 class="fw-bold mb-3 text-warning">Enlaces Rápidos</h6>
+                    <ul class="list-unstyled small d-flex flex-column gap-2">
+                        <li><a href="#inicio" class="text-white-50 text-decoration-none">Inicio</a></li>
+                        <li><a href="#nosotros" class="text-white-50 text-decoration-none">Nosotros</a></li>
+                        <li><a href="#variedades" class="text-white-50 text-decoration-none">Variedades</a></li>
+                        <li><a href="#estadisticas" class="text-white-50 text-decoration-none">Estadísticas</a></li>
+                        <li><a href="#contacto" class="text-white-50 text-decoration-none">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-6">
+                    <h6 class="fw-bold mb-3 text-warning">Contacto Directo</h6>
+                    <ul class="list-unstyled small text-white-50 d-flex flex-column gap-2">
+                        <li><i class="fa-solid fa-location-dot me-2 text-warning"></i> Av. Las Palmeras #452, Ciudad Café</li>
+                        <li><i class="fa-solid fa-phone me-2 text-warning"></i> +591 7000-1234</li>
+                        <li><i class="fa-solid fa-envelope me-2 text-warning"></i> contacto@saborancestral.cafe</li>
+                        <li><i class="fa-solid fa-clock me-2 text-warning"></i> Lun - Sáb: 08:00 - 20:00</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h6 class="fw-bold mb-3 text-warning">Datos del Estudiante</h6>
+                    <div class="p-3 bg-dark rounded-3 border border-secondary text-white-50 small">
+                        <p class="mb-1"><strong>Estudiante:</strong> Fabricio Alejanfro Villegas Zeballos</p>
+                        <p class="mb-1"><strong>Materia:</strong> Desarrollo Web I</p>
+                        <p class="mb-0"><strong>Semestre:</strong> 2026</p>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-secondary my-4">
+            <div class="row text-center text-white-50 small">
+                <div class="col-12">
+                    <p class="mb-0">&copy; 2026 Sabor Ancestral - Café de Especialidad. Todos los derechos reservados. Creado con Bootstrap 5.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+    <script src="../../../assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+</body>
+</html>

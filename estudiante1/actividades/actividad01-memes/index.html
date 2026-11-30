@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Práctica de HTML con listas, imágenes locales y enlaces.">
+  <title>Práctica HTML | Memes</title>
+  <style>
+    :root { color-scheme: light; --ink: #202c29; --green: #245c46; --mint: #eaf3ed; --line: #dce5df; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 28px 18px 50px; color: var(--ink); background: #f5f7f4; font: 16px/1.65 "Segoe UI", Arial, sans-serif; }
+    .back-link { display: inline-flex; gap: 8px; max-width: 860px; margin: 0 auto 18px; color: var(--green); font-size: 13px; font-weight: 700; text-decoration: none; }
+    .page { max-width: 860px; margin: auto; padding: clamp(24px, 5vw, 48px); border: 1px solid var(--line); border-radius: 14px; background: #fff; box-shadow: 0 18px 45px rgba(27, 55, 39, .07); }
+    .eyebrow { color: #63816e; font-size: 11px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; }
+    h1 { margin: 8px 0; color: var(--green); font-size: clamp(30px, 5vw, 44px); line-height: 1.12; }
+    .lead { max-width: 620px; color: #65756d; }
+    .content-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 30px; }
+    .panel { padding: 21px; border: 1px solid var(--line); border-radius: 10px; background: #fbfcfa; }
+    h2 { margin: 0 0 14px; font-size: 20px; }
+    h3 { margin: 0 0 8px; font-size: 14px; }
+    ol, ul { margin: 0; padding-left: 22px; color: #53635a; }
+    li + li { margin-top: 6px; }
+    .gallery { margin-top: 28px; }
+    .meme-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    figure { overflow: hidden; margin: 0; border: 1px solid var(--line); border-radius: 9px; background: #fff; }
+    figure img { display: block; width: 100%; aspect-ratio: 5 / 3; object-fit: cover; }
+    figcaption { padding: 11px 14px; color: #596a60; font-size: 12px; }
+    .references { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 25px; padding-top: 20px; border-top: 1px solid var(--line); }
+    .references a { color: var(--green); font-size: 13px; font-weight: 700; }
+    @media (max-width: 600px) { .content-grid, .meme-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <a class="back-link" href="../../../index.html"><span aria-hidden="true">←</span> Volver al portafolio</a>
+  <main class="page">
+    <p class="eyebrow">Práctica 01 · Fundamentos de HTML</p>
+    <h1>Especial de memes</h1>
+    <p class="lead">Una página sencilla para practicar encabezados, párrafos, listas, imágenes y enlaces con HTML semántico.</p>
+
+    <div class="content-grid">
+      <section class="panel" aria-labelledby="ordered-title">
+        <h2 id="ordered-title">Memes conocidos</h2>
+        <h3>Lista ordenada</h3>
+        <ol>
+          <li>El gato en la mesa</li>
+          <li>El perro Doge</li>
+          <li>El novio distraído</li>
+        </ol>
+      </section>
+      <section class="panel" aria-labelledby="unordered-title">
+        <h2 id="unordered-title">¿Por qué nos gustan?</h2>
+        <h3>Lista desordenada</h3>
+        <ul>
+          <li>Nos hacen reír y compartir.</li>
+          <li>Representan situaciones cotidianas.</li>
+          <li>Se entienden en pocos segundos.</li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="gallery" aria-labelledby="gallery-title">
+      <h2 id="gallery-title">Galería ilustrada</h2>
+      <div class="meme-grid">
+        <figure><img src="img/meme-gato.svg" alt="Ilustración original de un gato frente a una mesa"><figcaption>Un clásico felino, dibujado para esta práctica.</figcaption></figure>
+        <figure><img src="img/meme-doge.svg" alt="Ilustración original de un perro con fondo colorido"><figcaption>Un perro listo para convertirse en meme.</figcaption></figure>
+      </div>
+    </section>
+
+    <nav class="references" aria-label="Enlaces relacionados">
+      <a href="https://knowyourmeme.com" target="_blank" rel="noreferrer">Explorar Know Your Meme ↗</a>
+      <a href="../../index.html">Ver las demás actividades →</a>
+    </nav>
+  </main>
+</body>
+</html>

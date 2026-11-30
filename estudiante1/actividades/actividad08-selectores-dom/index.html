@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Laboratorio interactivo de selectores del DOM con JavaScript.">
+    <title>INNOVACOMP | Laboratorio de Selectores DOM</title>
+    <!-- Estilos CSS integrados con temática Cyberpunk / Oscura -->
+    <style>
+        :root {
+            --bg-color: #0b0f19;
+            --card-bg: #131c2e;
+            --accent-cyan: #00f3ff;
+            --accent-purple: #9d00ff;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .portfolio-return {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto 18px;
+            color: var(--accent-cyan);
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--accent-cyan);
+            padding-bottom: 15px;
+            width: 100%;
+            max-width: 900px;
+        }
+
+        header h1 {
+            color: var(--accent-cyan);
+            font-size: 2rem;
+            text-shadow: 0 0 10px rgba(0, 243, 255, 0.4);
+        }
+
+        header p {
+            color: var(--text-muted);
+            font-size: 1rem;
+            margin-top: 5px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            width: 100%;
+            max-width: 900px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .panel {
+            background-color: var(--card-bg);
+            border: 1px solid rgba(157, 0, 255, 0.3);
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+        }
+
+        .panel h2 {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            color: var(--accent-purple);
+            border-left: 4px solid var(--accent-purple);
+            padding-left: 8px;
+        }
+
+        .tech-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .tech-card:hover {
+            border-color: var(--accent-cyan);
+            transform: translateY(-2px);
+        }
+
+        .tech-card h3 {
+            font-size: 1rem;
+            color: var(--text-main);
+        }
+
+        .tech-card p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .controls {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        button {
+            background: linear-gradient(135deg, var(--accent-purple), #581c87);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: opacity 0.2s, transform 0.2s;
+            text-align: left;
+        }
+
+        button:hover {
+            opacity: 0.9;
+            transform: scale(1.01);
+        }
+
+        .form-group {
+            margin-top: 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        label {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        input[type="text"] {
+            background: #0b0f19;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 8px;
+            border-radius: 4px;
+            color: white;
+        }
+
+        #console-output {
+            margin-top: 20px;
+            width: 100%;
+            max-width: 900px;
+            background: #000;
+            border: 1px solid var(--accent-cyan);
+            border-radius: 8px;
+            padding: 15px;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.85rem;
+            color: var(--accent-cyan);
+            min-height: 80px;
+            max-height: 150px;
+            overflow-y: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <a class="portfolio-return" href="../../../index.html">← Volver al portafolio</a>
+
+    <!-- Encabezado principal (Objetivo para getElementById) -->
+    <header>
+        <h1 id="main-title">INNOVACOMP Ecosystem</h1>
+        <p class="subtitle">Demostración Práctica de Selectores DOM en JavaScript</p>
+    </header>
+
+    <div class="container">
+        <!-- Panel 1: Elementos Interactivos (Clases, Etiquetas, IDs) -->
+        <div class="panel">
+            <h2>Módulos Tecnológicos</h2>
+
+            <div class="tech-card">
+                <h3>Inteligencia Artificial</h3>
+                <p>Modelos locales y automatización con Ollama y Make.</p>
+            </div>
+
+            <div class="tech-card">
+                <h3>Desarrollo Web</h3>
+                <p>Aplicaciones modernas con Next.js, React y Tailwind.</p>
+            </div>
+
+            <div class="tech-card">
+                <h3>Ciberseguridad</h3>
+                <p>Pruebas de penetración y auditorías en Kali Linux.</p>
+            </div>
+        </div>
+
+        <!-- Panel 2: Controles y Pruebas con Selectores -->
+        <div class="panel">
+            <h2>Panel de Pruebas DOM</h2>
+            <div class="controls">
+                <!-- 1. getElementById -->
+                <button id="btn-id">1. Usar getElementById (Modificar Título)</button>
+
+                <!-- 2. getElementsByClassName -->
+                <button id="btn-class">2. Usar getElementsByClassName (Resaltar Tarjetas)</button>
+
+                <!-- 3. getElementsByTagName -->
+                <button id="btn-tag">3. Usar getElementsByTagName (Contar Párrafos)</button>
+
+                <!-- 4. getElementsByName (Formulario) -->
+                <div class="form-group">
+                    <label>Campo con atributo name="developer":</label>
+                    <input type="text" name="developer" value="Fabricio - INNOVACOMP">
+                    <button id="btn-name">4. Usar getElementsByName</button>
+                </div>
+
+                <!-- 5. querySelector / querySelectorAll -->
+                <button id="btn-query">5. Usar querySelectorAll (Estilo Avanzado)</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Consola visual en pantalla para ver los resultados -->
+    <div id="console-output">> Consola de eventos DOM inicializada... Haga clic en los botones para probar cada selector.</div>
+
+    <!-- Archivo JS separado -->
+    <script src="app.js"></script>
+</body>
+</html>
