@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 2 | Formulario de registro | Fabrizio Martino</title>
+</head>
+<body>
+    <h1>Ejemplos Formularios</h1>
+    <form action="../../../../Working%20files/Fabrizio%20Martino%20Carrillo/U2%20-%20PRACTICA%20FORMS/Registrar.php" method="post">
+        
+        <label for="nombre">Nombre completo</label><br>
+        <input type="text" id="nombre" name="nombre" required><br><br>
+ 
+        <label for="direccion">Dirección</label><br>
+        <input type="text" id="direccion" name="direccion"><br><br>
+
+        <label for="telefono">Teléfono</label><br>
+        <input type="tel" id="telefono" name="telefono"><br><br>
+
+        <label for="descripcion">Descripción</label><br>
+        <input type="text" id="descripcion" name="descripcion"><br><br>
+
+        <label for="correo">Correo</label><br>
+        <input type="email" id="correo" name="correo" required><br><br>
+
+        <label for="password">Contraseña</label><br>
+        <input type="password" id="password" name="password" required><br><br>
+
+        <label for="edad">Edad</label><br>
+        <input type="number" id="edad" name="edad"><br><br>
+
+        <label for="web">Sitio web favorito</label><br>
+        <input type="url" id="web" name="web"><br><br>
+
+        <label for="busqueda">Búsqueda</label><br>
+        <input type="search" id="busqueda" name="busqueda"><br><br>
+
+        <label for="fecha_hora">Fecha y hora</label><br>
+        <input type="datetime-local" id="fecha_hora" name="fecha_hora"><br><br>
+       
+        <label for="estado_civil">Estado civil</label><br>
+        <select name="estado_civil" id="estado_civil">
+            <option value="soltero">Soltero</option>
+            <option value="casado">Casado</option>
+            <option value="divorciado">Divorciado</option>
+        </select>
+        <br><br>
+
+        <!-- Elementos adicionales basados en tu tabla de referencia -->
+        <label for="archivo">Subir archivo (Ej: <input type="file">)</label><br>
+        <input type="file" id="archivo" name="archivo"><br><br>
+
+        <label>Género (Ej: <input type="radio">):</label><br>
+        <input type="radio" id="masculino" name="genero" value="M">
+        <label for="masculino">Masculino</label>
+        <input type="radio" id="femenino" name="genero" value="F">
+        <label for="femenino">Femenino</label><br><br>
+
+        <input type="checkbox" id="terminos" name="terminos" required>
+        <label for="terminos">Acepto los términos y condiciones</label><br><br>
+
+        <input type="reset" value="BORRAR TODO">
+        <input type="submit" value="REGISTRARSE">
+    </form>
+</body>
+</html>

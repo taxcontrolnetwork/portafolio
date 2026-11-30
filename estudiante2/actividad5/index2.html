@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi espacio personal | Actividad 5 | Fabrizio Martino</title>
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<style>
+    /* Estilos personalizados con mi toque */
+    .parrafo-personal {
+        color: #8b0000;
+        font-weight: 500;
+    }
+    .custom-hero {
+        background: linear-gradient(135deg, #2c3e50, #4ca1af);
+        color: white;
+        border-radius: 12px;
+    }
+</style>
+</head>
+<body class="bg-light">
+
+<div class="container py-4">
+
+    <!-- Barra de navegación personalizada -->
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark rounded mb-4 shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="#">Mi Sitio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Proyectos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección de bienvenida -->
+    <div class="p-5 mb-4 custom-hero shadow">
+        <h1 class="display-5 fw-bold">¡Hola, bienvenido a mi rincón web!</h1>
+        <p class="col-md-8 fs-4">Aquí experimento, aprendo y diseño cada línea de código a mi manera.</p>
+        <button class="btn btn-warning btn-lg fw-bold text-dark">Explorar</button>
+    </div>
+
+    <!-- Párrafos con toque personal -->
+    <p class="parrafo-personal fs-5">
+        Este es mi espacio personal de pruebas. Cada sección refleja un poco de lo que voy descubriendo mientras programo y construyo cosas desde cero.
+    </p>
+    <p class="text-muted">
+        La constancia y la práctica constante son las que transforman una simple línea de código en un proyecto real.
+    </p>
+
+    <!-- Botones de acción -->
+    <div class="mb-4">
+        <button class="btn btn-outline-dark me-2">Acción principal</button>
+        <form class="d-inline" action="">
+            <input type="submit" class="btn btn-outline-success" value="Enviar datos">
+        </form>
+    </div>
+
+    <!-- Botones temáticos de Bootstrap -->
+    <div class="mb-4">
+        <span class="d-block mb-2 fw-bold text-secondary">Paleta de estilos rápidos:</span>
+        <button type="button" class="btn btn-primary">Principal</button>
+        <button type="button" class="btn btn-secondary">Secundario</button>
+        <button type="button" class="btn btn-success">Éxito</button>
+        <button type="button" class="btn btn-danger">Alerta</button>
+        <button type="button" class="btn btn-warning text-dark">Atención</button>
+        <button type="button" class="btn btn-info text-white">Info</button>
+        <button type="button" class="btn btn-dark">Oscuro</button>
+    </div>
+
+    <!-- Tabla de registros -->
+    <div class="card mb-4 shadow-sm border-0">
+        <div class="card-header bg-dark text-white fw-bold">Registro de Actividades</div>
+        <div class="card-body p-0">
+            <table class="table table-striped mb-0">
+                <thead>
+                    <tr>
+                        <th scope="col">#</th>
+                        <th scope="col">Tarea</th>
+                        <th scope="col">Estado</th>
+                        <th scope="col">Detalle</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">1</th>
+                        <td>Diseño Base</td>
+                        <td>Completado</td>
+                        <td>@html</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">2</th>
+                        <td>Estilos CSS</td>
+                        <td>En proceso</td>
+                        <td>@css</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">3</th>
+                        <td>Funcionalidad JS</td>
+                        <td>Pendiente</td>
+                        <td>@js</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

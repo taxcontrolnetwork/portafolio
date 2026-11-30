@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prácticas con CSS - Completo</title>
+    <style>
+        /* Selector por nombre de etiqueta */
+        p {
+            color: blue;
+            background-color: antiquewhite;
+        }
+        ul {
+            background-color: aquamarine;
+        }
+
+        /* Selector por id (Ejemplo anterior) */
+        #xd {
+            color: green;
+            background-color: black;
+        }
+
+        /* Selector por clase (Ejemplo anterior) */
+        .frase {
+            color: blueviolet;
+        }
+
+        /* Selector por atributo */
+        [href="https://www.univalle.edu/"] {
+            background-color: pink;
+        }
+
+        /* --- ESTILOS PARA LAS 6 FRASES CÉLEBRES (IDs y Clases) --- */
+        #frase-id-1 {
+            color: #ffffff;
+            background-color: #2c3e50;
+            padding: 5px;
+        }
+        #frase-id-2 {
+            color: #e74c3c;
+            background-color: #ecf0f1;
+            padding: 5px;
+        }
+        #frase-id-3 {
+            color: #d35400;
+            background-color: #f9e79f;
+            padding: 5px;
+        }
+        .clase-estilo-1 {
+            color: #16a085;
+            font-style: italic;
+        }
+        .clase-estilo-2 {
+            color: #8e44ad;
+            font-weight: bold;
+        }
+        .clase-estilo-3 {
+            color: #2980b9;
+            text-decoration: underline;
+        }
+
+        /* --- ESTILOS PARA LOS 10 LENGUAJES DE PROGRAMACIÓN (IDs y Clases) --- */
+        /* Clases */
+        .lang-rojo { color: red; background-color: #fadbd8; }
+        .lang-azul { color: blue; background-color: #ebf5fb; }
+        .lang-verde { color: green; background-color: #e8f8f5; }
+        .lang-naranja { color: darkorange; background-color: #fef5e7; }
+        .lang-morado { color: purple; background-color: #f4ecf7; }
+
+        /* IDs */
+        #lang-id-1 { color: #fff; background-color: #333; }
+        #lang-id-2 { color: #008080; background-color: #e0f2f1; }
+        #lang-id-3 { color: #b7950b; background-color: #fcf3cf; }
+        #lang-id-4 { color: #c0392b; background-color: #fadbd8; }
+        #lang-id-5 { color: #27ae60; background-color: #e9f7ef; }
+    </style>
+</head>
+<body>
+
+    <!-- SECCIÓN 1: CSS en línea (Atributo style) -->
+    <h2 style="color: red; background-color: blue;">Formas de incorporar CSS en el HTML - Frases célebres (En línea)</h2>
+    
+    <p style="color: red; background-color: blue;">
+        No hay que ir para atrás ni para darse impulso (Lao Tsé).
+    </p>
+    
+    <p style="color: red; background-color: blue;">
+        Trabajar hasta estar convencido de una cosa: que trabajar es menos aburrido que divertirse (Charles Dickens).
+    </p>
+
+    <hr>
+
+    <!-- SECCIÓN 2: CSS Interno y Selectores -->
+    <h2>Formas de incorporar CSS en HTML (Estilo Interno y Selectores)</h2>
+    <p>Hola</p>
+    <p>Charlie Kirk</p>
+    <p id="xd">
+        Santa Cruz de la Sierra, también conocida como Santa Cruz, es una ciudad de Bolivia, ubicada en los llanos orientales del país, en la cuenca del Amazonas, a orillas del río Piraí.
+    </p>
+    
+    <ul>
+        <li>El señor de los anillos</li>
+        <li>Whiplash</li>
+        <li>El prestigio</li>
+    </ul>
+    
+    <p class="frase">
+        "Sé el cambio que quieres ver en el mundo." — Mahatma Gandhi
+    </p>
+    
+    <a href="https://www.univalle.edu/">Univalle</a><br>
+    <a href="https://www.univalle.edu/?page_id=20038">Sobre univalle</a><br>
+
+    <hr>
+
+    <!-- SECCIÓN 3: Agregar 6 frases célebres seleccionando por ID y Clases -->
+    <h2>6 Frases Célebres (Seleccionadas por ID y Clases)</h2>
+    <p id="frase-id-1">1. "Pienso, luego existo." — René Descartes (ID)</p>
+    <p id="frase-id-2">2. "La vida es aquello que te va sucediendo mientras estás ocupado haciendo otros planes." — John Lennon (ID)</p>
+    <p id="frase-id-3">3. "El conocimiento es poder." — Francis Bacon (ID)</p>
+    <p class="clase-estilo-1">4. "El éxito es ir de fracaso en fracaso sin perder el entusiasmo." — Winston Churchill (Clase)</p>
+    <p class="clase-estilo-2">5. "No juzgues cada día por la cosecha que recojas, sino por las semillas que siembres." — Robert Louis Stevenson (Clase)</p>
+    <p class="clase-estilo-3">6. "La imaginación es más importante que el conocimiento." — Albert Einstein (Clase)</p>
+
+    <hr>
+
+    <!-- SECCIÓN 4: Lista de 10 lenguajes de programación pintados por ID y Clases -->
+    <h2>10 Lenguajes de Programación (Pintados por ID y Clases)</h2>
+    <ul>
+        <li class="lang-rojo">1. C++ (Clase)</li>
+        <li class="lang-azul">2. Python (Clase)</li>
+        <li class="lang-verde">3. JavaScript (Clase)</li>
+        <li class="lang-naranja">4. Java (Clase)</li>
+        <li class="lang-morado">5. PHP (Clase)</li>
+        <li id="lang-id-1">6. C# (ID)</li>
+        <li id="lang-id-2">7. TypeScript (ID)</li>
+        <li id="lang-id-3">8. Go (ID)</li>
+        <li id="lang-id-4">9. Rust (ID)</li>
+        <li id="lang-id-5">10. Swift (ID)</li>
+    </ul>
+
+</body>
+</html>

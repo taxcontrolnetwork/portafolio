@@ -8,11 +8,15 @@
   <link rel="stylesheet" href="../assets/vendor/bootstrap/bootstrap.min.css">
   <link rel="stylesheet" href="../assets/css/portfolio.css">
 </head>
-<body class="portfolio-page">
+<body class="portfolio-page fabrizio-portfolio">
   <header class="site-header">
     <nav class="site-nav container" aria-label="Navegación principal">
       <a class="wordmark" href="../index.html"><span class="wordmark-icon" aria-hidden="true">&lt;/&gt;</span> Bitácora<span>Web</span></a>
-      <a class="nav-cta" href="../index.html">Portada del grupo <span aria-hidden="true">↗</span></a>
+      <div class="nav-links">
+        <a href="../index.html">Portada del grupo</a>
+        <a href="#actividades">Actividades</a>
+        <a class="nav-cta" href="https://github.com/taxcontrolnetwork/trabajo-colaborativo" target="_blank" rel="noreferrer">Repositorio <span aria-hidden="true">↗</span></a>
+      </div>
     </nav>
   </header>
   <main>
@@ -21,15 +25,120 @@
         <a class="student-back" href="../index.html"><span aria-hidden="true">←</span> Portafolio del grupo</a>
         <p class="eyebrow">PORTAFOLIO INDIVIDUAL · DESARROLLO WEB I</p>
         <h1>Fabrizio<br><span>Martino</span></h1>
-        <p>Este espacio está reservado para las actividades, capturas y vistas previas que Fabrizio incorpore a su página individual.</p>
-        <div class="student-details"><span>Integrante del equipo</span><span>Trabajo individual pendiente de agregar</span></div>
+        <p>Un registro de las prácticas y proyectos realizados durante el semestre con HTML, CSS y Bootstrap.</p>
+        <div class="student-details"><span>7 actividades</span><span>HTML y CSS</span><span>Bootstrap</span></div>
       </div>
     </section>
-    <section class="activities-section">
+    <section class="activities-section" id="actividades">
       <div class="container">
-        <p class="eyebrow">ACTIVIDADES DEL SEMESTRE</p>
-        <h2 class="mb-4">Próximamente</h2>
-        <div class="empty-state"><strong>Este portafolio aún no tiene actividades cargadas.</strong>El integrante puede añadir aquí sus proyectos con título, descripción, captura local y un enlace de vista previa, manteniendo la estructura del repositorio.</div>
+        <div class="activities-heading">
+          <div><p class="eyebrow">TRABAJOS DEL SEMESTRE</p><h2>Prácticas y proyectos</h2></div>
+          <span class="activity-count" id="activityCount">7 actividades</span>
+        </div>
+        <div class="filter-list" role="group" aria-label="Filtrar actividades">
+          <button class="filter-button" type="button" data-filter="all" aria-pressed="true">Todas</button>
+          <button class="filter-button" type="button" data-filter="html" aria-pressed="false">HTML</button>
+          <button class="filter-button" type="button" data-filter="css" aria-pressed="false">CSS</button>
+          <button class="filter-button" type="button" data-filter="bootstrap" aria-pressed="false">Bootstrap</button>
+          <button class="filter-button" type="button" data-filter="javascript" aria-pressed="false">JavaScript</button>
+        </div>
+
+        <div class="activity-grid">
+          <article class="activity-card" data-category="html">
+            <a class="activity-preview" href="actividad1/index.html" aria-label="Abrir actividad 1 de productos Waka"><img src="actividad1/img/WAKA-PORTADA.png" alt="Productos Waka de colores" loading="lazy"></a>
+            <div class="activity-body">
+              <div class="activity-meta"><span>Fundamentos · HTML</span><span class="activity-number">01 / 07</span></div>
+              <h3>Listas, imágenes y enlaces</h3>
+              <p>Práctica de estructura HTML con listas ordenadas y desordenadas, productos Waka, imágenes locales y enlaces externos.</p>
+              <div class="activity-tags"><span>HTML5</span><span>Listas</span><span>Enlaces</span></div>
+              <div class="activity-links"><a href="actividad1/index.html">Ver proyecto <span aria-hidden="true">↗</span></a><a href="actividad1/img/WAKA-PORTADA.png">Imagen</a></div>
+            </div>
+          </article>
+
+          <article class="activity-card" data-category="html">
+            <div class="activity-preview activity-preview-live">
+              <iframe src="actividad2/index.html" title="Vista previa del formulario de registro de Fabrizio" loading="lazy" tabindex="-1"></iframe>
+              <a href="actividad2/index.html" aria-label="Abrir actividad 2: formulario de registro"></a>
+            </div>
+            <div class="activity-body">
+              <div class="activity-meta"><span>Formularios · HTML</span><span class="activity-number">02 / 07</span></div>
+              <h3>Formulario de registro</h3>
+              <p>Formulario HTML con datos personales, contacto, selección, archivo, opciones y aceptación de términos.</p>
+              <div class="activity-tags"><span>HTML5</span><span>Formularios</span><span>Validación</span></div>
+              <div class="activity-links"><a href="actividad2/index.html">Ver proyecto <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+
+          <article class="activity-card" data-category="css">
+            <div class="activity-preview activity-preview-live">
+              <iframe src="actividad3/index.html" title="Vista previa de las prácticas CSS de Fabrizio" loading="lazy" tabindex="-1"></iframe>
+              <a href="actividad3/index.html" aria-label="Abrir actividad 3: prácticas con CSS"></a>
+            </div>
+            <div class="activity-body">
+              <div class="activity-meta"><span>Estilos · CSS</span><span class="activity-number">03 / 07</span></div>
+              <h3>Prácticas con CSS</h3>
+              <p>Ejercicios de estilos en línea, selectores por etiqueta, ID, clase y atributo, además de frases y lenguajes.</p>
+              <div class="activity-tags"><span>CSS</span><span>Selectores</span><span>Clases e ID</span></div>
+              <div class="activity-links"><a href="actividad3/index.html">Ver proyecto <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+
+          <article class="activity-card" data-category="css">
+            <div class="activity-preview activity-preview-live">
+              <iframe src="actividad4/Practica%20web%20-%20copia/index.html" title="Vista previa de la práctica CSS externo de Fabrizio" loading="lazy" tabindex="-1"></iframe>
+              <a href="actividad4/Practica%20web%20-%20copia/index.html" aria-label="Abrir actividad 4: práctica de CSS externo"></a>
+            </div>
+            <div class="activity-body">
+              <div class="activity-meta"><span>Estilos · CSS</span><span class="activity-number">04 / 07</span></div>
+              <h3>Práctica de CSS externo</h3>
+              <p>Aplicación de estilos con una hoja CSS externa, selectores por etiqueta, clase e ID para presentar productos destacados.</p>
+              <div class="activity-tags"><span>CSS</span><span>Selectores</span><span>Hoja externa</span></div>
+              <div class="activity-links"><a href="actividad4/Practica%20web%20-%20copia/index.html">Ver proyecto <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+
+          <article class="activity-card" data-category="bootstrap">
+            <div class="activity-preview activity-preview-live">
+              <iframe src="actividad5/index.html" title="Vista previa de la maquetación Bootstrap de Fabrizio" loading="lazy" tabindex="-1"></iframe>
+              <a href="actividad5/index.html" aria-label="Abrir actividad 5: maquetación con Bootstrap"></a>
+            </div>
+            <div class="activity-body">
+              <div class="activity-meta"><span>Diseño adaptable · Bootstrap</span><span class="activity-number">05 / 07</span></div>
+              <h3>Maquetación y componentes Bootstrap</h3>
+              <p>Prácticas con cuadrícula y columnas responsivas, componentes, botones, tabla y estilos personalizados.</p>
+              <div class="activity-tags"><span>Bootstrap</span><span>Grid</span><span>Componentes</span></div>
+              <div class="activity-links"><a href="actividad5/index.html">Ver ejercicio <span aria-hidden="true">↗</span></a><a href="actividad5/index2.html">Página personal</a></div>
+            </div>
+          </article>
+
+          <article class="activity-card" data-category="bootstrap">
+            <div class="activity-preview activity-preview-live">
+              <iframe src="actividad6/index.html" title="Vista previa de la página iPhone 18 Pro Max de Fabrizio" loading="lazy" tabindex="-1"></iframe>
+              <a href="actividad6/index.html" aria-label="Abrir actividad 6: página de iPhone 18 Pro Max"></a>
+            </div>
+            <div class="activity-body">
+              <div class="activity-meta"><span>Proyecto · Bootstrap</span><span class="activity-number">06 / 07</span></div>
+              <h3>iPhone 18 Pro Max</h3>
+              <p>Página de producto con carrusel de imágenes, especificaciones técnicas, formulario de contacto y diseño adaptable.</p>
+              <div class="activity-tags"><span>Bootstrap</span><span>Carrusel</span><span>Formulario</span></div>
+              <div class="activity-links"><a href="actividad6/index.html">Ver proyecto <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+
+          <article class="activity-card" data-category="bootstrap">
+            <div class="activity-preview activity-preview-live">
+              <iframe src="actividad7/index.html" title="Vista previa del portafolio de Emiliano Martínez creado por Fabrizio" loading="lazy" tabindex="-1"></iframe>
+              <a href="actividad7/index.html" aria-label="Abrir actividad 7: portafolio de Emiliano Martínez"></a>
+            </div>
+            <div class="activity-body">
+              <div class="activity-meta"><span>Proyecto · Bootstrap</span><span class="activity-number">07 / 07</span></div>
+              <h3>Portafolio de Emiliano “Dibu” Martínez</h3>
+              <p>Sitio multipágina con perfil, experiencia, educación, logros, referencias y contacto, maquetado con Bootstrap.</p>
+              <div class="activity-tags"><span>Bootstrap</span><span>Multipágina</span><span>Diseño adaptable</span></div>
+              <div class="activity-links"><a href="actividad7/index.html">Ver proyecto <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
   </main>

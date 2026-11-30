@@ -13,5 +13,5 @@ Sitio web del portafolio disponible en: <https://taxcontrolnetwork.github.io/por
   6. Landing page de cafetería con carrusel y formulario.
   7. Planes de almacenamiento y tabla comparativa.
   8. Selectores del DOM con JavaScript.
-- **Página individual — Fabrizio Martino** (`estudiante2/`), con espacio para actividades y evidencias.
+- **Portafolio individual — Fabrizio Martino** (`estudiante2/`), con 7 actividades y vistas previas de sus proyectos, incluida una página multipágina sobre Emiliano “Dibu” Martínez.
 - **Recursos incluidos localmente:** Bootstrap 5.3.3 y los recursos visuales de los proyectos.
